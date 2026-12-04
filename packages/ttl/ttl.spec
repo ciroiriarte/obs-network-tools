@@ -1,5 +1,5 @@
 Name:           ttl
-Version:        0.26.0
+Version:        0.27.0
 Release:        1%{?dist}
 Summary:        Network diagnostic tool — traceroute/mtr-style TUI with hop stats
 License:        MIT OR Apache-2.0
@@ -81,6 +81,14 @@ fi
 %endif
 
 %changelog
+* Fri Dec 04 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.27.0-1
+- fix(deps): update url for RUSTSEC-2026-0592 (#187)
+- chore(deps): bump maxminddb (#186)
+- fix(deps): update cookie to 0.18.3 (#188)
+- chore(deps): bump the cargo-dependencies group across 1 directory with 5 updates (#191)
+- Toggle reverse DNS while tracing (#192)
+- Bump version to v0.27.0
+
 * Sun Nov 15 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.26.0-1
 - Update quinn-udp to fix security audit failure (#183)
 - Keep a valid RFC 5837 object when a malformed one claims its role first (#175)

@@ -1,3 +1,14 @@
+ttl (0.27.0-1) unstable; urgency=medium
+
+  * fix(deps): update url for RUSTSEC-2026-0592 (#187)
+  * chore(deps): bump maxminddb (#186)
+  * fix(deps): update cookie to 0.18.3 (#188)
+  * chore(deps): bump the cargo-dependencies group across 1 directory with 5 updates (#191)
+  * Toggle reverse DNS while tracing (#192)
+  * Bump version to v0.27.0
+
+ -- Ciro Iriarte <ciro.iriarte+software@gmail.com>  Fri, 04 Dec 2026 14:43:17 +0000
+
 ttl (0.26.0-1) unstable; urgency=medium
 
   * Update quinn-udp to fix security audit failure (#183)
