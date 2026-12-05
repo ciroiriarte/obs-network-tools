@@ -1,5 +1,5 @@
 Name:           ttl
-Version:        0.27.0
+Version:        0.27.1
 Release:        1%{?dist}
 Summary:        Network diagnostic tool — traceroute/mtr-style TUI with hop stats
 License:        MIT OR Apache-2.0
@@ -81,6 +81,10 @@ fi
 %endif
 
 %changelog
+* Sat Dec 05 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.27.1-1
+- Preserve config ownership on save (#194)
+- Bump version to v0.27.1
+
 * Fri Dec 04 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.27.0-1
 - fix(deps): update url for RUSTSEC-2026-0592 (#187)
 - chore(deps): bump maxminddb (#186)
