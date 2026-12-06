@@ -1,5 +1,5 @@
 Name:           xfr
-Version:        0.15.0
+Version:        0.15.1
 Release:        1%{?dist}
 Summary:        Modern network bandwidth testing tool with TUI
 License:        MIT OR Apache-2.0
@@ -52,6 +52,18 @@ install -Dm0644 docs/%{name}.1 %{buildroot}%{_mandir}/man1/%{name}.1
 %{_mandir}/man1/%{name}.1%{ext_man}
 
 %changelog
+* Sun Dec 06 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.15.1-1
+- fix(deps): patch quinn-udp and rustix security advisories (#320)
+- fix(deps): patch url security advisory (#324)
+- fix(deps): update cookie to 0.18.3 (#325)
+- fix: keep file ownership when saving under sudo (#327)
+- build(deps): bump taiki-e/install-action (#321)
+- build(deps): bump the rust-dependencies group across 1 directory with 11 updates (#328)
+- fix: warn when sudo log setup falls back to a root-owned directory (#329)
+- test: allow timer skew in the paced-duration floor (#330)
+- build(deps): drop unmaintained humantime and update yanked pin-project-lite (#331)
+- Bump version to v0.15.1
+
 * Thu Nov 12 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.15.0-1
 - feat: optional tui feature and minimal router release binaries (#311)
 - build(deps): bump the rust-dependencies group with 2 updates (#313)
