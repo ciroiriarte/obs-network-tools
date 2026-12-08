@@ -1,3 +1,12 @@
+ttl (0.27.2-1) unstable; urgency=medium
+
+  * Find mkdir on NixOS for root config saves (#195)
+  * fix(deps): update serde_json to 1.0.157 (#196)
+  * Restore pre-AVX2 Linux x86_64 release builds (#198)
+  * Bump version to v0.27.2
+
+ -- Ciro Iriarte <ciro.iriarte+software@gmail.com>  Tue, 08 Dec 2026 18:11:10 +0000
+
 ttl (0.27.1-1) unstable; urgency=medium
 
   * Preserve config ownership on save (#194)

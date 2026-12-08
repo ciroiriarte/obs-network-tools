@@ -1,5 +1,5 @@
 Name:           ttl
-Version:        0.27.1
+Version:        0.27.2
 Release:        1%{?dist}
 Summary:        Network diagnostic tool — traceroute/mtr-style TUI with hop stats
 License:        MIT OR Apache-2.0
@@ -81,6 +81,12 @@ fi
 %endif
 
 %changelog
+* Tue Dec 08 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.27.2-1
+- Find mkdir on NixOS for root config saves (#195)
+- fix(deps): update serde_json to 1.0.157 (#196)
+- Restore pre-AVX2 Linux x86_64 release builds (#198)
+- Bump version to v0.27.2
+
 * Sat Dec 05 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 0.27.1-1
 - Preserve config ownership on save (#194)
 - Bump version to v0.27.1
