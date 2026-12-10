@@ -1,4 +1,87 @@
 -------------------------------------------------------------------
+Thu Dec 10 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 2.17.0-1
+
+- fix: make offline ISOs self-contained and honour their flags
+- ci: build release ISOs once, add Leap 16.0, smoke-test installers
+- fix: check RPM ISO bundles with rpm --test; drop awk from CI
+- fix: keep mstflint out of Rocky 9 ISOs unless asked for
+- ci: add Trivy and Checkov security scan on GitHub Actions
+- fix(nic-xray): optics lane health, LLDP trimming and DOT fixes
+- fix(nic-xray): address PR #40 review findings
+- fix(nic-xray): keep bash in UTF-8 when en_US.UTF-8 is not installed
+- fix(nic-xray): keep a trailing newline in the -s separator
+- test(nic-xray): skip awk-backed tests when awk is not installed
+- fix: merge fix/issue-34-nic-xray-bugs into main (#40)
+- ci: fix nic-report tests on ubuntu-latest (Ubuntu 26.04)
+- ci: address review of the nic-report CI fix
+- ci: merge fix/ci-nic-report-ubuntu-26.04 into main (#42)
+- fix(nic-sweep): fail on unwritten sweeps, IPv6, progress and inventory
+- fix(nic-sweep): reject zoned IPv6 jump hosts; exit 3 in --help
+- fix(nic-sweep): only write errors block publication; review follow-ups
+- test(nic-sweep): cover the sweep.json re-read; scope interrupt cleanup
+- fix(nic-sweep): no stray rows from a host whose export fails part-way
+- fix: merge fix/issue-37-nic-sweep into main (#43)
+- fix(nic-report): never replace an input; measured window; special links
+- fix(nic-report): review follow-ups on outputs and the measured window
+- fix(nic-report): refuse outputs that share an inode with an input
+- fix(nic-report): check in-place outputs on the open descriptor
+- fix(nic-report): write in-place targets one at a time
+- fix(nic-report): take an input's identity from the opened file
+- fix: merge fix/issue-36-nic-report into main (#44)
+- fix(nic-xray): CLI consistency and docs drift
+- fix(nic-xray): review follow-ups on watch mode and short options
+- fix(nic-xray): wrap control without rmam; restore trap first
+- test(nic-xray): skip CLI runs nobody cannot read; guard the marker
+- fix: merge fix/issue-35-nic-xray-cli into main (#45)
+- fix(ci): check the offline ISO version label against its contents
+- fix(ci): review follow-ups on the ISO version check
+- fix: merge fix/issue-39-iso-version into main (#46)
+- fix(nic-report): never replace a file of a sweep directory
+- fix(nic-report): resolve sweep-file checks as the kernel does
+- fix(nic-report): no folded missing dirs; guard read sweeps' storage
+- fix(nic-report): any sweep along the path guards its nodes/
+- fix: merge fix/issue-47-sweep-files into main (#48)
+- fix(nic-xray): label multi-standard optics by BR Nominal and speed
+- fix(nic-sweep): run the tools directly when the SSH user is root
+- fix(nic-sweep): keep sudo and its option in separate words for zsh
+- fix(nic-xray): narrow the SFP label clean-up and keep it fork-free
+- fix(nic-health): no pre-FEC BER when the active FEC is off
+- test(nic-sweep): run the login-shell tests in CI; review follow-ups
+- ci: refresh apt indexes before installing the login shells
+- fix(nic-health): only say how the BER was estimated when it is computed
+- fix(nic-health): keep the BER when corrected bits move despite FEC Off
+- fix: merge fix/issue-49-sfp-aoc-label into main (#52)
+- fix: merge fix/issue-50-root-no-sudo into main (#53)
+- test(nic-health): drop a duplicated FEC fixture line
+- fix: merge fix/issue-51-ber-fec-off into main (#54)
+- docs: make full LLDP VLAN list an opt-in per port (tags)
+- docs: tell users to remove the old interface all LLDP setting
+- docs: merge docs/lldp-full-vlan-opt-in into main (#58)
+- feat(nic-xray): flag a possibly truncated LLDP VLAN list
+- feat(nic-health): X710 LLDP exposure and firmware recovery checks
+- docs: document the truncated VLAN flag and the X710 checks
+- fix(nic-health): never run lldpctl without a time limit
+- feat: merge feat/issue-57-lldp-tool-features into main (#59)
+- test(nic-xray): end-to-end checks for the truncated VLAN flag
+- docs: regenerate nic-xray samples from a live X710 host
+- fix(nic-health): ask lldpctl even with the X710 firmware LLDP agent on
+- docs: merge docs/issue-60-live-host-samples into main (#62)
+- test: merge test/issue-55-outputs-samples into main (#61)
+- fix: merge fix/known-issue-fw-lldp-agent into main (#63)
+- docs: regenerate nic-health samples from a current capture (#64)
+- fix(nic-health): report fw recovery for functions with no netdev
+- fix(nic-report): count function-level ASIC findings toward their ASIC
+- feat(nic-report): readable summary, linked actions, accessible pages
+- fix(nic-report): never call uncollected hosts clean in the status line
+- fix(nic-health): check fw recovery when discovery finds no NIC
+- fix(nic-health): report journal read failures when no NIC is found
+- fix: merge fix/report-bdf-asic-facts into main (#67)
+- feat: merge feat/report-ux into main (#73)
+- test(nic-health): use a distinct name for the saved port declaration
+- fix: merge fix/fw-recovery-host-row into main (#65)
+- chore: bump version to 2.17.0
+
+-------------------------------------------------------------------
 Tue Oct 27 2026 Ciro Iriarte <ciro.iriarte+software@gmail.com> - 2.16.0-1
 
 - feat: flag low Rx against the host's own ports in nic-health
